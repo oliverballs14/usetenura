@@ -81,7 +81,7 @@
 
   /* map with time slider */
   var mb = $('#mapbox'), mapDemoed = false, setHz = null;
-  if (mb) {
+  if (mb && !window.TENURA_DASH) {
     var props = [
       { t: 'Flat 4, Marsh Road', a: 'Hereford · 2 bed', x: 22, y: 46, rent: 1150, since: 'Mar 2025', r: [.08, .08, .1, .1], why: '11 of 12 payments on time, same day each month.' },
       { t: '12 Tanner Street', a: 'Hereford · 1 bed', x: 45, y: 62, rent: 820, since: 'Aug 2025', r: [.35, .52, .66, .74], why: 'Three late payments in four months, drifting about 4 days later each month.' },
@@ -149,7 +149,7 @@
         }, 1500);
       }
     });
-  }, { threshold: .2 });
+  }, { threshold: 0.01, rootMargin: '0px 0px -8% 0px' });
   $$('.rv,#steps,#fcard,#mapbox').forEach(function (e) { io.observe(e); });
 
   /* pilot form */
