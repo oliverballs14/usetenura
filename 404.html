@@ -4,37 +4,42 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Page not found — Tenura</title>
-<meta name="robots" content="noindex"/>
-<link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
-<link rel="stylesheet" href="/shared.css"/>
-<link rel="stylesheet" href="theme.css"/>
+<meta name="description" content="That page does not exist."/>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any"/>
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="canonical" href="https://usetenura.com/404.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Tenura"/>
+<meta property="og:title" content="Page not found — Tenura"/>
+<meta property="og:description" content="That page does not exist."/>
+<meta property="og:url" content="https://usetenura.com/404.html"/>
+<meta property="og:image" content="https://usetenura.com/og.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="theme-color" content="#080c0a"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/site.css"/>
 </head>
 <body>
-
-<nav>
-  <a href="/" class="nav-logo"><img class="lm" src="logo-mark.svg" alt="" width="27" height="27"><span>Tenura</span></a>
-  <ul class="nav-links">
-    <li><a href="/problem.html">The problem</a></li>
-    <li><a href="/how-it-works.html">How it works</a></li>
-    <li><a href="/for-landlords.html">For landlords</a></li>
-    <li><a href="/#waitlist" class="nav-cta">Join waitlist</a></li>
-  </ul>
-</nav>
-
-<section class="page-hero" style="min-height:70vh; display:flex; align-items:center; border-bottom:none;">
-  <div class="page-hero-inner">
-    <p class="s-num">404</p>
-    <h1>That page <em>doesn't exist</em></h1>
-    <p class="page-hero-sub" style="margin-bottom:32px;">The link may be old, or mistyped. Head back to the start.</p>
-    <a href="/" class="btn btn-primary">Back to Tenura</a>
-  </div>
-</section>
-
-<footer>
-  <div class="f-logo"><img class="lm" src="logo-mark.svg" alt="" width="27" height="27"><span>Tenura</span></div>
-  <div class="f-copy">© 2026 · Built in the UK · <a href="/privacy.html">Privacy</a></div>
-</footer>
-
-<script src="/menu.js"></script>
+<header class="nav" id="nav"><div class="pillbar"><a class="logo" href="/index.html"><img src="/logo-mark.svg" alt="" width="24" height="24"/><span>Tenura</span></a>
+<nav class="tabs" id="tabs" aria-label="Main"><span class="ind" id="ind"></span><a href="/index.html" data-v="home">Home</a><a href="/how-it-works.html" data-v="pred">Predictions</a><a href="/for-landlords.html" data-v="port">Portfolio</a><a href="/problem.html" data-v="evid">Evidence</a><a href="/pilot.html" data-v="pilot">Pilot</a></nav>
+<a class="btn sm" href="/pilot.html">Request a pilot</a>
+<button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button></div></header>
+<div class="prog" id="prog"></div>
+<div class="panel" id="panel" hidden><div class="pn-top"><a class="logo" href="/index.html"><img src="/logo-mark.svg" alt="" width="24" height="24"/><span>Tenura</span></a><button class="burger pn-close" type="button" aria-label="Close menu" style="display:block"><span style="top:19px;transform:rotate(45deg)"></span><span style="top:19px;transform:rotate(-45deg)"></span></button></div>
+<div class="pn-links"><a href="/index.html">Home</a><a href="/how-it-works.html">Predictions</a><a href="/for-landlords.html">Portfolio</a><a href="/problem.html">Evidence</a><a href="/pilot.html">Pilot</a><a href="/demo/">Live demo</a><a href="/privacy.html">Privacy</a></div>
+<div class="pn-act"><a class="btn" href="/pilot.html">Request a pilot</a><a class="btn alt" href="/demo/">Try the live demo</a></div></div>
+<main>
+<section class="hero"><div class="wrap"><div class="pill">404</div>
+<h1 style="font-size:clamp(34px,6vw,60px)">That page doesn't exist.</h1>
+<p class="lead">The link may be old, or mistyped. Head back to the start.</p>
+<div class="acts"><a class="btn" href="/">Back to Tenura</a></div></div></section>
+</main>
+<footer class="foot"><div class="wrap"><a class="logo" href="/"><img src="/logo-mark.svg" alt="" width="22" height="22"/><span>Tenura</span></a>
+<div>© 2026 · Built in the UK · <a href="/demo/">Live demo</a> · <a href="/privacy.html">Privacy</a> · <a href="mailto:hello@usetenura.com">hello@usetenura.com</a></div></div></footer>
+<script src="/site.js"></script>
 </body>
 </html>

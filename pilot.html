@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Request a pilot — Tenura</title>
+<meta name="description" content="Run a free Tenura pilot with your letting agency. Send a past rent ledger, see what we would have caught, and help shape what we build."/>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any"/>
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="canonical" href="https://usetenura.com/pilot.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Tenura"/>
+<meta property="og:title" content="Request a pilot — Tenura"/>
+<meta property="og:description" content="Run a free Tenura pilot with your letting agency. Send a past rent ledger, see what we would have caught, and help shape what we build."/>
+<meta property="og:url" content="https://usetenura.com/pilot.html"/>
+<meta property="og:image" content="https://usetenura.com/og.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="theme-color" content="#080c0a"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="site.css"/>
+</head>
+<body>
+<header class="nav" id="nav"><div class="pillbar"><a class="logo" href="index.html"><img src="logo-mark.svg" alt="" width="24" height="24"/><span>Tenura</span></a>
+<nav class="tabs" id="tabs" aria-label="Main"><span class="ind" id="ind"></span><a href="index.html" data-v="home">Home</a><a href="how-it-works.html" data-v="pred">Predictions</a><a href="for-landlords.html" data-v="port">Portfolio</a><a href="problem.html" data-v="evid">Evidence</a><a href="pilot.html" data-v="pilot" class="on">Pilot</a></nav>
+<a class="btn sm" href="pilot.html">Request a pilot</a>
+<button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button></div></header>
+<div class="prog" id="prog"></div>
+<div class="panel" id="panel" hidden><div class="pn-top"><a class="logo" href="index.html"><img src="logo-mark.svg" alt="" width="24" height="24"/><span>Tenura</span></a><button class="burger pn-close" type="button" aria-label="Close menu" style="display:block"><span style="top:19px;transform:rotate(45deg)"></span><span style="top:19px;transform:rotate(-45deg)"></span></button></div>
+<div class="pn-links"><a href="index.html">Home</a><a href="how-it-works.html">Predictions</a><a href="for-landlords.html">Portfolio</a><a href="problem.html">Evidence</a><a href="pilot.html">Pilot</a><a href="demo/">Live demo</a><a href="privacy.html">Privacy</a></div>
+<div class="pn-act"><a class="btn" href="pilot.html">Request a pilot</a><a class="btn alt" href="demo/">Try the live demo</a></div></div>
+<main>
+<section class="ph"><div class="wrap">
+  <div class="eyebrow rv">The pilot</div>
+  <h2 class="rv">Live in a week, with proof on your own data.</h2>
+  <div class="steps" id="steps">
+    <div class="card step rv"><small>01</small><h3>Send a past rent ledger</h3><p>A CSV export from your system. We never touch the money.</p></div>
+    <div class="card step rv" style="--d:.15s"><small>02</small><h3>See what we'd have caught</h3><p>A backtest on your history, with the reasons for every flag.</p></div>
+    <div class="card step rv" style="--d:.3s"><small>03</small><h3>Go live and shape it</h3><p>Weekly check-ins. What you tell us decides what we build next.</p></div>
+  </div>
+  <div class="terms rv"><span>Free</span><span>No contract</span><span>Stop any time</span><span>Data terms agreed in writing</span></div>
+  <h2 class="rv" style="font-size:clamp(24px,3.4vw,34px);margin-top:70px" id="request">Tell us about your agency</h2>
+  <form class="pform rv" id="pform" novalidate>
+    <label>Your name<input type="text" name="name" required autocomplete="name"/></label>
+    <label>Agency<input type="text" name="agency" required autocomplete="organization"/></label>
+    <label class="full">Work email<input type="email" name="email" required autocomplete="email"/></label>
+    <label>Tenancies you manage<select name="tenancies"><option>Under 50</option><option>50 to 200</option><option>200 to 500</option><option>500+</option></select></label>
+    <label>Lettings software<select name="software"><option>Not sure</option><option>Reapit</option><option>Alto</option><option>Street</option><option>Jupix</option><option>Rentman</option><option>Other</option></select></label>
+    <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true"/>
+    <div class="full"><button class="btn" id="pgo" type="submit">Request a pilot</button><div id="pmsg" role="status" aria-live="polite"></div>
+    <p class="note" style="margin-top:12px">We use your details only to contact you about the pilot. <a href="privacy.html" style="border-bottom:1px solid var(--line)">Privacy</a>. Prefer email? <a href="mailto:hello@usetenura.com" style="border-bottom:1px solid var(--line)">hello@usetenura.com</a></p></div>
+  </form>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><a class="logo" href="index.html"><img src="logo-mark.svg" alt="" width="22" height="22"/><span>Tenura</span></a>
+<div>© 2026 · Built in the UK · <a href="demo/">Live demo</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:hello@usetenura.com">hello@usetenura.com</a></div></div></footer>
+<script src="site.js"></script>
+</body>
+</html>
