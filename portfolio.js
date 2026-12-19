@@ -240,6 +240,6 @@
       demoed = true; var k = 0;
       setTimeout(function () { var iv = setInterval(function () { k++; hz = k; renderAll(); if (k >= 3) { clearInterval(iv); setTimeout(function () { hz = 0; renderAll(); }, 1600); } }, 1300); }, 1600);
     });
-  }, { threshold: .35 });
+  }, { threshold: 0, rootMargin: '0px 0px -35% 0px' });
   io.observe($('#dash'));
 })();
